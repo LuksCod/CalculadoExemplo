@@ -1,0 +1,11 @@
+C:\Users\etec\Desktop\CalculadoraExemplo\bin\Debug\net10.0\CalculadoraExemplo.deps.json
+C:\Users\etec\Desktop\CalculadoraExemplo\bin\Debug\net10.0\CalculadoraExemplo.dll
+C:\Users\etec\Desktop\CalculadoraExemplo\bin\Debug\net10.0\CalculadoraExemplo.pdb
+C:\Users\etec\Desktop\CalculadoraExemplo\obj\Debug\net10.0\CalculadoraExemplo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\etec\Desktop\CalculadoraExemplo\obj\Debug\net10.0\CalculadoraExemplo.AssemblyInfoInputs.cache
+C:\Users\etec\Desktop\CalculadoraExemplo\obj\Debug\net10.0\CalculadoraExemplo.AssemblyInfo.cs
+C:\Users\etec\Desktop\CalculadoraExemplo\obj\Debug\net10.0\CalculadoraExemplo.csproj.CoreCompileInputs.cache
+C:\Users\etec\Desktop\CalculadoraExemplo\obj\Debug\net10.0\CalculadoraExemplo.dll
+C:\Users\etec\Desktop\CalculadoraExemplo\obj\Debug\net10.0\refint\CalculadoraExemplo.dll
+C:\Users\etec\Desktop\CalculadoraExemplo\obj\Debug\net10.0\CalculadoraExemplo.pdb
+C:\Users\etec\Desktop\CalculadoraExemplo\obj\Debug\net10.0\ref\CalculadoraExemplo.dll
